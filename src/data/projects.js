@@ -37,8 +37,8 @@ export const uxProjects = [
     discipline: 'ux',
     label:      'CASE STUDY / 2026',
     title:      'IoT Smart Home Applications + Devices',
-    meta:       'IoT · Mobile App · Embedded UX · Cloud',
-    tags:       ['IoT', 'Mobile UX', 'Embedded', 'Figma', 'Prototyping', 'Azure', 'Smart Home'],
+    meta:       'UX Design · Mobile · Embedded Systems · Cloud',
+    tags:       ['Figma', 'Azure', 'Prototyping', 'React Native', 'User Research'],
     summary:    'UX design across a connected suite of luxury smart water devices, spanning a consumer mobile app, embedded display interfaces, and cloud-connected controls. Launched at KBIS 2024 and recognized with an industry award.',
     year:       '2026',
     role:       'UX Designer',
@@ -68,11 +68,12 @@ export const uxProjects = [
   },
   {
     slug:       'financial-forecasting-software',
+    featured:   true,
     discipline: 'ux',
     label:      'CASE STUDY / 2025',
     title:      'Financial Forecasting Software',
-    meta:       'UX Design · Prototyping · Cross-functional Collaboration',
-    tags:       ['Figma', 'Miro', 'TypeScript', 'HTML/CSS', 'Prototyping', 'Finance', 'Enterprise'],
+    meta:       'UX Design · Product Strategy · Enterprise Software',
+    tags:       ['Figma', 'Miro', 'TypeScript', 'HTML/CSS', 'React', 'Azure'],
     summary:    'Replaced a decade-old Excel-based forecasting tool with a modern web application for a pharmaceutical corporation. What once took a full day now takes under 30 minutes, and the user base grew from 20 to over 80. Specific UI and client data are omitted per NDA.',
     year:       '2025',
     role:       'UX Designer',
@@ -97,12 +98,11 @@ export const uxProjects = [
   },
   {
     slug:       'vet-rebates-app',
-    featured:   true,
     discipline: 'ux',
     label:      'CASE STUDY / 2024',
     title:      'Veterinary Rebates App',
-    meta:       'Strategy · Discovery · Roadmapping · Prototyping',
-    tags:       ['Discovery', 'Story Mapping', 'Prototyping', 'Forecasting', 'Product Roadmap', 'React', 'Azure'],
+    meta:       'UX Design · Discovery · Product Strategy',
+    tags:       ['Figma', 'Miro', 'React', 'Azure', 'Story Mapping', 'User Research'],
     summary:    'Turned a consultant\'s strategy slides into a practical, leadership-approved roadmap for a global animal health company\'s vet rebates tool.',
     year:       '2024',
     role:       'UX Lead',
@@ -161,8 +161,8 @@ export const webProjects = [
     discipline: 'web',
     label:      'WEB + BRAND / 2022',
     title:      'Forerunners Consulting',
-    meta:       'Website · Brand System · Marketing Content',
-    tags:       ['WordPress', 'Elementor', 'Brand Identity', 'Content Strategy', 'Figma', 'SEO'],
+    meta:       'Web Design · Brand Identity · Content Strategy',
+    tags:       ['WordPress', 'Elementor', 'Figma', 'SEO', 'HubSpot'],
     summary:    'Multi-year freelance engagement building the full web presence and brand system for a supply chain consulting firm. Starting from a single logo and growing it into a complete identity, site, and suite of marketing materials.',
     year:       '2022',
     role:       'Freelance Designer & Developer',
@@ -220,12 +220,11 @@ export const webProjects = [
   },
   {
     slug:       'frontega',
-    featured:   true,
     discipline: 'web',
     label:      'WEB + BRAND / 2023',
     title:      'Frontega',
-    meta:       'Marketing Site · Brand Identity · 2-Week Build',
-    tags:       ['React', 'Figma', 'Brand Identity', 'SEP', 'Typography', 'Motion'],
+    meta:       'Web Design · Brand Identity · Marketing',
+    tags:       ['React', 'Figma', 'Tailwind', 'Typography', 'Motion'],
     summary:    'Brand identity and marketing site for Frontega, SEP\'s investment arm. Designed and shipped in two weeks — logo to live site.',
     year:       '2023',
     role:       'Designer & Developer',
@@ -269,11 +268,12 @@ export const webProjects = [
   },
   {
     slug:       'envista-corporate',
+    featured:   true,
     discipline: 'web',
     label:      'WEB DEV / 2022',
     title:      'enVista Corporate Website',
-    meta:       'Corporate Site · CMS · Brand Alignment',
-    tags:       ['WordPress', 'Figma', 'Brand Identity', 'CMS', 'Responsive'],
+    meta:       'Web Design · CMS · Information Architecture',
+    tags:       ['WordPress', 'HubSpot', 'Figma', 'Elementor', 'SEO'],
     summary:    'Started as a graphic designer supplying a 15+ person marketing team with everything from icons to multipage client reports. Led the visual design and technical build of a full site overhaul in 2020 — covering IA, a searchable media hub, and HubSpot/WordPress integration.',
     year:       '2022',
     role:       'Lead Designer & Developer',
@@ -345,8 +345,8 @@ export const webProjects = [
     discipline: 'web',
     label:      'WEB APP / 2020',
     title:      'GillNet Fishing App',
-    meta:       'Web App · UI Design · Fishing Tools',
-    tags:       ['React', 'Figma', 'UI Design', 'Web App', 'Data'],
+    meta:       'UI Design · Web Application · Data Visualization',
+    tags:       ['React', 'Figma', 'TypeScript', 'Mapping APIs'],
     summary:    'A web application built for fishing enthusiasts to log catches, track spots, and access conditions data in one place.',
     year:       '2020',
     role:       'Designer & Developer',
@@ -374,18 +374,19 @@ export const graphicProjects = [
     slug:       'raptor-poster-series',
     featured:   true,
     discipline: 'graphic',
-    label:      'POSTER DESIGN / 2021',
+    label:      'POSTER DESIGN / 2018',
+    cardImage:  { src: '/images/raptor-poster-series-thumbnail.jpg', alt: 'Raptor Poster Series' },
     title:      'Raptor Poster Series',
-    meta:       'Poster Design · Illustration · Print',
-    tags:       ['Illustrator', 'Photoshop', 'Poster', 'Typography', 'Print'],
-    summary:    'A personal series of illustrated posters built around birds of prey. Each piece pairs detailed illustration with bold typographic composition.',
-    year:       '2021',
-    role:       'Designer & Illustrator',
+    meta:       'Poster Design · Photo Editing · Typography',
+    tags:       ['Adobe Photoshop', 'InDesign', 'Print Production'],
+    summary:    'A personal series of large-format posters celebrating birds of prey. Each piece draws on the anatomical uniqueness of its subject, pairing heavily edited photography with a classical typographic system printed to full-bleed production specs.',
+    year:       '2018',
+    role:       'Designer',
     client:     'Personal Project',
-    duration:   'Ongoing series',
+    duration:   'N/A',
     accentColor: '#1a2e14',
     overview:
-      'The Raptor Poster Series is a personal project driven by a long-standing interest in birds of prey and editorial design. Each poster is built around a single subject, pairing detailed illustration with typographic layouts that treat the bird as both specimen and icon.',
+      'The Raptor Poster Series is a personal project driven by a long-standing interest in birds of prey and editorial design. Each poster is built around a single subject, leaning into the anatomical detail and uniqueness of each bird: the distinct silhouette of a wingspan, the structure of talons, the particular feather patterning that makes each species immediately recognizable. Though it is one of my older pieces, it remains one I am deeply proud of in both its final form and its execution.',
     challenge:
       'Personal projects are easy to start and hard to finish. The challenge was establishing a visual system tight enough to hold the series together across subjects while leaving room for each piece to have its own character.',
     approach:
@@ -394,6 +395,17 @@ export const graphicProjects = [
       'A growing series of large-format posters combining vector illustration with layered typographic composition. The visual language borrows from natural history print and scientific field guides while staying firmly in contemporary graphic design.',
     outcome:
       'An ongoing body of personal work that keeps illustration skills sharp outside of client work. Several prints have been shared at local design community events.',
+    disciplines: [
+      { label: 'Photo Editing',    detail: 'Using a combination of Adobe Creative Cloud products, primarily Photoshop, I worked with open source photography of each bird species and heavily altered them. Each subject was masked from its background and processed through a custom effect that transformed the photo to resemble the fine engraving style found in USD currency illustrations.' },
+      { label: 'Typography',       detail: 'Where many designs default to pairing multiple typefaces, these posters take the opposite approach: a single typeface throughout. Garamond was chosen for its elegance, organic structure, and readability. Renowned as one of the most widely used typefaces in history and the gold standard for book printing and long-form body text, it also complemented the older compositional style of the series naturally.' },
+      { label: 'Composition',      detail: 'The series was designed with a shared system and layout so each poster reads as part of a cohesive whole, while still having its own distinguishing details. Inspiration came from textbooks and scientific documents, leaning into a classical visual language. The goal was a poster you could imagine hanging in a nature center in a state park or in the office of someone who studies these birds professionally.' },
+      { label: 'Print Production', detail: 'Each poster was produced on a production-level printer, with full responsibility for the end-to-end process: sourcing the printing paper, calibrating the machine and color profiles, and setting crop marks to ensure full bleed output. Special attention was given to how the pigment of the paper stock affects ink color, requiring adjustments to maintain the intended palette across different media.' },
+    ],
+    heroImages: [
+      { src: '/images/raptor_poster_1.png', alt: 'Raptor Poster 1' },
+      { src: '/images/raptor_poster_2.png', alt: 'Raptor Poster 2' },
+      { src: '/images/raptor_poster_3.png', alt: 'Raptor Poster 3' },
+    ],
     images: [],
     links: [],
   },
@@ -403,8 +415,8 @@ export const graphicProjects = [
     discipline: 'graphic',
     label:      'CONTRACT / 2024',
     title:      'Reveel Branding + Marketing Assets',
-    meta:       'Visual Identity · Marketing · Social Media',
-    tags:       ['Illustrator', 'Figma', 'Infographics', 'Slide Decks', 'Social Media', 'Marketing Collateral'],
+    meta:       'Visual Identity · Brand Design · Marketing',
+    tags:       ['Illustrator', 'Figma', 'InDesign', 'Infographics', 'Slide Decks'],
     summary:    'Contract work with Reveel\'s VP of Marketing to expand their visual identity into infographics, slide decks, marketing collateral, and social media visual assets.',
     year:       '2024',
     role:       'Freelance Designer',
@@ -443,7 +455,7 @@ export const graphicProjects = [
     label:      'POSTER DESIGN / 2025',
     title:      'ESOP EOM Poster — National Winner',
     meta:       'Poster Design · Print · Illustration',
-    tags:       ['Illustrator', 'Print Design', 'Poster', 'Typography', 'Employee Ownership'],
+    tags:       ['Illustrator', 'Print Design', 'Typography', 'TEA'],
     summary:    'Designed the winning poster for The ESOP Association\'s 2025 Employee Ownership Month contest, chosen from over 30 submissions nationwide.',
     year:       '2025',
     role:       'Graphic Designer',
@@ -478,7 +490,7 @@ export const graphicProjects = [
     label:      'BRAND DESIGN / 2024',
     title:      'SEP + Frontega Branding Assets',
     meta:       'Brand Design · Internal Assets · Print',
-    tags:       ['Illustrator', 'Figma', 'Brand Identity', 'Print', 'Internal'],
+    tags:       ['Illustrator', 'Figma', 'Print', 'Brand Guidelines'],
     summary:    'Graphic design assets created for Software Engineering Professionals and Frontega — event materials, internal brand collateral, and print pieces produced as part of in-house design work.',
     year:       '2024',
     role:       'Senior UX Designer',
@@ -503,10 +515,18 @@ export const graphicProjects = [
 // ─── Helpers ──────────────────────────────────────────────────────
 export const allProjects = [...uxProjects, ...webProjects, ...graphicProjects]
 
-/** Returns all projects marked featured: true, preserving UX → Web → Graphic order.
- *  To change which projects appear in the home carousel, toggle featured: true/false above. */
+/** Returns featured projects in the explicit carousel order defined below.
+ *  To reorder, change the slug array. To add/remove, toggle featured: true/false above. */
 export function getFeaturedProjects() {
-  return allProjects.filter(p => p.featured)
+  const order = [
+    'forerunners-consulting',
+    'financial-forecasting-software',
+    'esop-eom-poster-2025',
+    'envista-corporate',
+    'raptor-poster-series',
+  ]
+  const featured = allProjects.filter(p => p.featured)
+  return order.map(slug => featured.find(p => p.slug === slug)).filter(Boolean)
 }
 
 export function getProjectBySlug(slug) {

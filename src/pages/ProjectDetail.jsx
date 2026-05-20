@@ -1,6 +1,6 @@
 import { useParams, Link, useNavigate } from 'react-router-dom'
 import { useEffect, useState, useRef } from 'react'
-import { ArrowLeft, ArrowRight, ArrowDown, ExternalLink, Tag, Calendar, User, Clock, PenTool, SquareCode, MonitorPlay, Mail, DoorClosedLocked } from 'lucide-react'
+import { ArrowLeft, ArrowRight, ArrowDown, ExternalLink, Tag, Calendar, User, Clock, PenTool, SquareCode, MonitorPlay, Mail, DoorClosedLocked, Aperture, Type, PencilRuler, Printer } from 'lucide-react'
 import PageWrapper from '../components/PageWrapper'
 import FadeIn from '../components/FadeIn'
 import { getProjectBySlug, getAdjacentProjects } from '../data/projects'
@@ -65,7 +65,7 @@ function CaseSection({ number, title, content, highlight = false }) {
   )
 }
 
-const ICON_MAP = { PenTool, SquareCode, MonitorPlay, Mail }
+const ICON_MAP = { PenTool, SquareCode, MonitorPlay, Mail, 'aperture': Aperture, 'type': Type, 'pencil-ruler': PencilRuler, 'printer': Printer }
 
 function ResponsibilitySection({ iconName, title, content, highlight = false }) {
   const Icon = ICON_MAP[iconName]
@@ -366,14 +366,22 @@ export default function ProjectDetail() {
                 ))}
               </div>
 
-              {project.images?.length > 0 && (
+              {(project.heroImages?.length > 0 || project.images?.length > 0) && (
                 <div className="space-y-1.5">
-                  {project.images[0].src
-                    ? <img src={project.images[0].src} alt={project.images[0].alt} className="w-full rounded" style={{ border: '1px solid var(--border-color)' }} loading="lazy" />
-                    : <ImagePlaceholder caption={null} accentColor={project.accentColor} index={0} />
+                  {project.heroImages?.length > 0
+                    ? (
+                      <div className="grid gap-4" style={{ gridTemplateColumns: `repeat(${project.heroImages.length}, 1fr)` }}>
+                        {project.heroImages.map((img, i) => (
+                          <img key={i} src={img.src} alt={img.alt} className="w-full rounded" style={{ border: '1px solid var(--border-color)', display: 'block' }} loading="lazy" />
+                        ))}
+                      </div>
+                    )
+                    : project.images[0].src
+                      ? <img src={project.images[0].src} alt={project.images[0].alt} className="w-full rounded" style={{ border: '1px solid var(--border-color)' }} loading="lazy" />
+                      : <ImagePlaceholder caption={null} accentColor={project.accentColor} index={0} />
                   }
                   <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 sm:gap-4">
-                    {project.images[0].caption
+                    {project.images?.[0]?.caption
                       ? <p className="font-mono text-xs" style={{ color: 'var(--text-muted)', letterSpacing: '0.05em' }}>↑ {project.images[0].caption}</p>
                       : <span />
                     }
@@ -418,11 +426,26 @@ export default function ProjectDetail() {
           <div className="flex items-center gap-3">
             <div className="flex-1 accent-line" />
             <span className="font-mono text-xs" style={{ color: 'var(--text-muted)' }}>
-              {project.responsibilities ? 'MY RESPONSIBILITIES' : 'THE STORY'}
+              {project.disciplines ? 'AREAS OF DISCIPLINE' : project.responsibilities ? 'MY RESPONSIBILITIES' : 'THE STORY'}
             </span>
             <div className="flex-1 accent-line" />
           </div>
-          {project.responsibilities ? (
+          {project.disciplines ? (
+            <div className="grid md:grid-cols-2 gap-3">
+              {project.disciplines.map(({ label, detail, icon }, i) => {
+                const iconKeys = ['aperture', 'type', 'pencil-ruler', 'printer']
+                return (
+                  <ResponsibilitySection
+                    key={label}
+                    iconName={icon ?? iconKeys[i]}
+                    title={label}
+                    content={detail}
+                    highlight={i === project.disciplines.length - 1}
+                  />
+                )
+              })}
+            </div>
+          ) : project.responsibilities ? (
             <div className="grid md:grid-cols-2 gap-3">
               {project.responsibilities.map((r, i) => (
                 <ResponsibilitySection
