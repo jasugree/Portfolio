@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from 'react'
-import { NavLink, useLocation } from 'react-router-dom'
+import { NavLink, Link, useLocation } from 'react-router-dom'
 import { Home, PenTool, SquareCode, MonitorSmartphone, Mail, MessageCircleMore, Menu, X, ChevronRight, ChevronLeft } from 'lucide-react'
 import ThemeToggle from './ThemeToggle'
 
@@ -101,7 +101,9 @@ export default function SideNav() {
           >
             {/* Logo — centered, always visible */}
             <div className="flex justify-center px-3" style={{ paddingTop: 12, paddingBottom: 24 }}>
-              <img src="/jsg_logo.svg" alt="JSG logo" className="nav-logo" style={{ width: 120, height: 120, objectFit: 'contain' }} />
+              <Link to="/" aria-label="Home">
+                <img src="/jsg_logo.svg" alt="JSG logo" className="nav-logo" style={{ width: 120, height: 120, objectFit: 'contain' }} />
+              </Link>
             </div>
 
             {/* Divider */}
@@ -257,7 +259,7 @@ export default function SideNav() {
       >
         {location.pathname.startsWith('/article') && <MobileScrollBar />}
         <div className="flex items-center gap-3">
-          <img src="/jsg_logo.svg" alt="JSG logo" className="nav-logo" style={{ width: 28, height: 28, objectFit: 'contain' }} />
+          <Link to="/" aria-label="Home"><img src="/jsg_logo.svg" alt="JSG logo" className="nav-logo" style={{ width: 28, height: 28, objectFit: 'contain' }} /></Link>
           <div className="flex flex-col leading-tight">
             <span className="font-display text-sm font-light uppercase" style={{ color: 'var(--accent-bright)' }}>
               Jake Greene's

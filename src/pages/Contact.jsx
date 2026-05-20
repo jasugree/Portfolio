@@ -4,10 +4,10 @@ import PageWrapper from '../components/PageWrapper'
 import FadeIn from '../components/FadeIn'
 
 const LINKS = [
-  { icon: Link,     label: 'LinkedIn',    href: 'https://linkedin.com/in/yourhandle', meta: '/in/yourhandle',        newTab: true  },
-  { icon: Code2,    label: 'GitHub',      href: 'https://github.com/yourhandle',      meta: '@yourhandle',           newTab: true  },
+  { icon: Link,     label: 'LinkedIn',    href: 'https://www.linkedin.com/in/jacob-s-greene/', meta: '/in/jacob-s-greene',  newTab: true  },
+  { icon: Code2,    label: 'GitHub',      href: 'https://github.com/jasugree',                meta: '@jasugree',           newTab: true  },
   { icon: FileText, label: 'Résumé / CV', href: '/resume.pdf',                        meta: 'PDF · Updated 2025',    newTab: true  },
-  { icon: Mail,     label: 'Email',       href: 'mailto:hello@yourdomain.com',        meta: 'hello@yourdomain.com',  newTab: false },
+  { icon: Mail,     label: 'Email',       href: 'mailto:jsgreene208@gmail.com',       meta: 'jsgreene208@gmail.com', newTab: false },
 ]
 
 const inputStyle = {
@@ -75,7 +75,7 @@ export default function Contact() {
           <div className="accent-line" />
           <h1 className="text-3xl md:text-4xl font-medium" style={{ color: 'var(--text-primary)' }}>Let's Talk</h1>
           <p className="max-w-xl text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
-            Open to new opportunities, collaborations, freelance projects, and conversations about design,
+            Happily employed, but always open to collaborations, freelance projects, and conversations about design,
             craft, and code. Drop a message and I'll get back to you within a couple of days.
           </p>
         </FadeIn>
@@ -189,8 +189,8 @@ export default function Contact() {
                 style={{ backgroundColor: '#22c55e', boxShadow: '0 0 8px #22c55e', animation: 'glowPulse 2s ease-in-out infinite' }}
               />
               <div>
-                <p className="text-sm font-semibold" style={{ color: 'var(--text-primary)' }}>Open to New Opportunities</p>
-                <p className="font-mono text-xs" style={{ color: 'var(--text-muted)' }}>Full-time · Contract · Advisory</p>
+                <p className="text-sm font-semibold" style={{ color: 'var(--text-primary)' }}>Happily Employed</p>
+                <p className="font-mono text-xs" style={{ color: 'var(--text-muted)' }}>Open to Freelance · Collaboration · Advisory</p>
               </div>
             </div>
           </FadeIn>

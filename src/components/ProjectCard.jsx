@@ -9,7 +9,7 @@
  */
 
 import { Link } from 'react-router-dom'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, Loader } from 'lucide-react'
 
 export function ProjectCard({ project: p, index = 0 }) {
   return (
@@ -19,12 +19,12 @@ export function ProjectCard({ project: p, index = 0 }) {
           className="relative w-full overflow-hidden flex-shrink-0"
           style={{ aspectRatio: '16/9', borderBottom: '1px solid var(--border-color)' }}
         >
-          {p.images?.[0]?.src ? (
+          {(p.cardImage?.src || p.images?.[0]?.src) ? (
             <img
-              src={p.images[0].src}
-              alt={p.images[0].alt || p.title}
+              src={p.cardImage?.src ?? p.images[0].src}
+              alt={p.cardImage?.alt ?? p.images[0].alt ?? p.title}
               className="absolute inset-0 w-full h-full object-cover"
-              style={{ objectPosition: p.images[0].objectPosition ?? 'center' }}
+              style={{ objectPosition: p.cardImage?.objectPosition ?? p.images[0]?.objectPosition ?? 'center' }}
             />
           ) : (
             <>
@@ -85,23 +85,24 @@ export function ComingSoonCard({ index = 0 }) {
               style={{ borderColor: 'var(--accent)', opacity: 0.4 }}
             />
           ))}
+          <Loader size={20} style={{ color: 'var(--accent)', opacity: 0.5 }} />
           <p className="font-mono text-xs tracking-widest uppercase" style={{ color: 'var(--text-muted)', opacity: 0.5 }}>
-            [ AWAITING ASSET ]
+            [ IN PROGRESS ]
           </p>
           <p
-            className="font-display text-xl font-medium text-center leading-snug"
+            className="font-display text-lg font-medium text-center leading-snug whitespace-nowrap"
             style={{ color: 'var(--text-muted)', opacity: 0.45 }}
           >
-            Something Good<br />Is Brewing
+            Does designing this portfolio count?
           </p>
           <p className="font-mono text-xs text-center" style={{ color: 'var(--text-muted)', opacity: 0.4 }}>
-            Case study still under wraps.<br />Check back soon.
+            More work on the way.
           </p>
         </div>
 
         {/* Footer tag strip */}
         <div className="flex flex-wrap gap-1.5 p-4">
-          {['Patience', 'Good Things', 'Worth the Wait'].map(t => (
+          {['Details will go here...'].map(t => (
             <span
               key={t}
               className="font-mono text-xs px-2 py-0.5 rounded-sm"

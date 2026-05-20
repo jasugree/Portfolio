@@ -9,34 +9,10 @@ import { getFeaturedProjects } from '../data/projects'
 
 const TIMELINE = [
   {
-    year: 'Sep 2024–Now',
-    role: 'Senior UX Designer',
-    company: 'SEP',
-    tags: ['User Research', 'Prototyping', 'Design Systems', 'Accessibility'],
-  },
-  {
-    year: 'Feb 2022–Aug 2024',
-    role: 'UX Designer',
-    company: 'SEP',
-    tags: ['UX Design', 'Figma', 'React', 'Cross-functional'],
-  },
-  {
-    year: 'May 2021–Feb 2022',
-    role: 'Creative Specialist',
-    company: 'enVista',
-    tags: ['Brand Design', 'Web', 'Video', 'Marketing Automation'],
-  },
-  {
-    year: 'Oct 2019–May 2021',
-    role: 'Creative Coordinator / Senior',
-    company: 'enVista',
-    tags: ['Graphic Design', 'Motion', 'Print', 'Digital'],
-  },
-  {
-    year: 'Jun 2018–Oct 2019',
-    role: 'Marketing & Lead Generation Manager',
-    company: 'Diversified.',
-    tags: ['Marketing', 'Lead Gen', 'Brand', 'Strategy'],
+    year: 'Jan 2016–Dec 2016',
+    role: 'ServeIT Web Design Intern',
+    company: 'IU Luddy',
+    tags: ['UI Design', 'Web', 'Nonprofit', 'Client Work'],
   },
   {
     year: 'May 2017–May 2018',
@@ -45,10 +21,34 @@ const TIMELINE = [
     tags: ['Graphic Design', 'Marketing', 'Office'],
   },
   {
-    year: 'Jan 2016–Dec 2016',
-    role: 'ServeIT Web Design Intern',
-    company: 'IU Luddy',
-    tags: ['UI Design', 'Web', 'Nonprofit', 'Client Work'],
+    year: 'Jun 2018–Oct 2019',
+    role: 'Graphic Designer & Marketing Specialist',
+    company: 'Diversified.',
+    tags: ['Marketing', 'Lead Gen', 'Brand', 'Strategy'],
+  },
+  {
+    year: 'Oct 2019–May 2021',
+    role: 'Graphic Designer / Senior',
+    company: 'enVista',
+    tags: ['Graphic Design', 'Motion', 'Print', 'Digital'],
+  },
+  {
+    year: 'May 2021–Feb 2022',
+    role: 'Creative Specialist / Web Designer',
+    company: 'enVista',
+    tags: ['Brand Design', 'Web', 'Video', 'Marketing Automation'],
+  },
+  {
+    year: 'Feb 2022–Aug 2024',
+    role: 'UX Designer',
+    company: 'SEP',
+    tags: ['UX Design', 'Figma', 'React', 'Cross-functional'],
+  },
+  {
+    year: 'Sep 2024–Now',
+    role: 'Senior UX Designer',
+    company: 'SEP',
+    tags: ['User Research', 'Prototyping', 'Design Systems', 'Accessibility'],
   },
 ]
 
@@ -240,27 +240,25 @@ export default function Home() {
           <div className="space-y-10">
 
             {/* ── Hero ── */}
-            <FadeIn step={0} as="section" aria-label="Introduction" className="space-y-4">
+            <FadeIn step={0} as="section" aria-label="Introduction" className="space-y-3">
               <p className="section-title">SYSTEM / INIT · PORTFOLIO_V2025</p>
               <div className="accent-line" />
 
-              {/* H1 always first on all breakpoints */}
-              <h1 className="pt-1 text-4xl md:text-5xl font-medium leading-tight tracking-tight" style={{ color: 'var(--text-primary)' }}>
-                Designing for{' '}
-                <span style={{ color: 'var(--accent)', textShadow: '0 0 24px var(--glow)' }}>
-                  Good.
-                </span>
-              </h1>
-
-              {/* Image (mobile: full-width below h1) + text+buttons side-by-side on desktop */}
+              {/* Text+buttons on left, image on right */}
               <div className="flex flex-col md:flex-row md:items-stretch gap-6">
 
-                {/* Text + buttons — second on mobile, first on desktop */}
-                <div className="flex-1 flex flex-col justify-between order-2 md:order-1">
-                  <p className="text-lg font-light" style={{ color: 'var(--text-secondary)', lineHeight: 1.7 }}>
-                    I'm Jake Greene, a curious designer who strives to find balance within the experiences I help bring to life. Whether building an application, refining a brand, or evaluating a product's direction, I work to uncover what is most optimal for my clients and their users. Rooted in graphic design and grown into UX, I bring both visual sensibility and technical range to every project I take on.
+                {/* Left: h1 + text + buttons */}
+                <div className="flex-1 flex flex-col justify-center gap-4 order-1">
+                  <h1 className="text-4xl md:text-5xl font-medium leading-tight tracking-tight" style={{ color: 'var(--text-primary)' }}>
+                    Design is{' '}
+                    <span style={{ color: 'var(--accent)', textShadow: '0 0 24px var(--glow)' }}>
+                      Balance.
+                    </span>
+                  </h1>
+                  <p className="text-sm md:text-lg font-light" style={{ color: 'var(--text-secondary)', lineHeight: 1.7 }}>
+                    I'm Jake Greene, a curious designer who strives to find balance within the experiences I help bring to life. Rooted in graphic design and grown into software design, I bring both visual sensibility and technical range to every project I take on.
                   </p>
-                  <div className="flex flex-col md:flex-row gap-3 pt-4">
+                  <div className="flex flex-col md:flex-row gap-3">
                     <Link
                       to="/ux"
                       className="inline-flex items-center justify-center gap-2 px-4 py-2 rounded text-sm font-medium animate-glow w-full md:w-auto"
@@ -278,8 +276,8 @@ export default function Home() {
                   </div>
                 </div>
 
-                {/* Image — hidden on mobile, fixed 220px on desktop */}
-                <div className="hidden md:flex order-2 bp-card md:w-56 md:flex-shrink-0" style={{ overflow: 'hidden', flexDirection: 'row' }}>
+                {/* Image — square on mobile (below buttons), tall sidebar on desktop */}
+                <div className="flex aspect-square md:aspect-auto md:h-[320px] order-3 md:order-2 bp-card md:w-56 md:flex-shrink-0" style={{ overflow: 'hidden', flexDirection: 'row' }}>
                   {/* Image + overlays */}
                   <div className="relative flex-1" style={{ minWidth: 0 }}>
                     <img
@@ -402,33 +400,96 @@ export default function Home() {
             <FadeIn step={6} as="section" aria-label="Career timeline" className="space-y-3">
               <p className="section-title">CAREER TRAJECTORY</p>
               <div className="relative">
-                <div className="absolute left-[7.5rem] top-0 bottom-0 w-px" aria-hidden="true" style={{ backgroundColor: 'var(--border-color)' }} />
-                <ol className="space-y-4 list-none">
-                  {TIMELINE.map(({ year, role, company, tags }, i) => (
-                    <li
-                      key={`${year}-${role}`}
-                      className="flex gap-4 items-start fade-stagger"
-                      style={{ animationDelay: `${0.28 + i * 0.07}s` }}
-                    >
-                      <span className="font-mono text-xs w-28 text-right flex-shrink-0 pt-0.5 leading-tight" style={{ color: 'var(--text-muted)' }}>
-                        {year}
-                      </span>
-                      <div
-                        aria-hidden="true"
-                        className="relative z-10 mt-1.5 w-2.5 h-2.5 rounded-full flex-shrink-0"
-                        style={{ backgroundColor: 'var(--accent)', boxShadow: '0 0 8px var(--glow)' }}
-                      />
-                      <div>
-                        <p className="text-sm font-semibold leading-tight" style={{ color: 'var(--text-primary)' }}>{role}</p>
-                        {company && (
-                          <p className="font-mono text-xs mt-0.5" style={{ color: 'var(--accent)', opacity: 0.8 }}>{company}</p>
+                <ol className="space-y-5 list-none">
+                  {TIMELINE.map(({ year, role, company, tags }, i) => {
+                    const isCurrent = i === TIMELINE.length - 1
+                    const dotSize = isCurrent ? '0.875rem' : '0.625rem'
+                    return (
+                      <li
+                        key={`${year}-${role}`}
+                        className="md:flex md:gap-6 md:items-start fade-stagger"
+                        style={{ position: 'relative', animationDelay: `${0.28 + i * 0.07}s` }}
+                      >
+                        {/* Desktop connecting line */}
+                        {i < TIMELINE.length - 1 && (
+                          <div aria-hidden="true" className="hidden md:block" style={{
+                            position: 'absolute',
+                            left: '10.5rem',
+                            top: '0.35rem',
+                            bottom: '-1.25rem',
+                            width: 1,
+                            backgroundColor: 'var(--border-color)',
+                          }} />
                         )}
-                        <div className="flex flex-wrap gap-1 mt-1.5" aria-label={`Skills: ${tags.join(', ')}`}>
-                          {tags.map(t => <span key={t} className="bp-tag" aria-hidden="true">{t}</span>)}
+                        {/* Mobile connecting line — flushed left */}
+                        {i < TIMELINE.length - 1 && (
+                          <div aria-hidden="true" className="md:hidden" style={{
+                            position: 'absolute',
+                            left: '0.3125rem',
+                            top: '0.35rem',
+                            bottom: '-1.25rem',
+                            width: 1,
+                            backgroundColor: 'var(--border-color)',
+                          }} />
+                        )}
+
+                        {/* Desktop year column */}
+                        <span className="hidden md:inline font-mono text-xs w-36 text-right flex-shrink-0 pt-0.5 leading-tight whitespace-nowrap" style={{ color: isCurrent ? 'var(--text-secondary)' : 'var(--text-muted)', fontWeight: isCurrent ? 600 : undefined }}>
+                          {year}
+                        </span>
+
+                        {/* Desktop dot — zero-width anchor so dot is centered on line */}
+                        <div aria-hidden="true" className="hidden md:block relative z-10 flex-shrink-0" style={{ width: 0 }}>
+                          <div style={{
+                            position: 'absolute',
+                            top: isCurrent ? '0.15rem' : '0.25rem',
+                            left: `calc(-${dotSize} / 2)`,
+                            width: dotSize,
+                            height: dotSize,
+                            borderRadius: '9999px',
+                            backgroundColor: 'var(--accent)',
+                            boxShadow: isCurrent ? '0 0 0 3px var(--bg-primary), 0 0 0 5px var(--accent), 0 0 14px var(--glow)' : '0 0 8px var(--glow)',
+                          }} />
                         </div>
-                      </div>
-                    </li>
-                  ))}
+
+                        {/* Mobile dot — absolutely positioned flush left, centered on line */}
+                        <div aria-hidden="true" className="md:hidden" style={{
+                          position: 'absolute',
+                          left: `calc(0.3125rem - ${dotSize} / 2)`,
+                          top: isCurrent ? '0.15rem' : '0.25rem',
+                          width: dotSize,
+                          height: dotSize,
+                          borderRadius: '9999px',
+                          zIndex: 10,
+                          backgroundColor: 'var(--accent)',
+                          boxShadow: isCurrent ? '0 0 0 3px var(--bg-primary), 0 0 0 5px var(--accent), 0 0 14px var(--glow)' : '0 0 8px var(--glow)',
+                        }} />
+
+                        {/* Content */}
+                        <div className="flex-1 pl-8 md:pl-0" style={{ paddingTop: isCurrent ? '0.05rem' : undefined }}>
+                          {/* Mobile-only date label — stacked above role */}
+                          <span className="md:hidden font-mono text-xs block mb-0.5 leading-tight" style={{ color: isCurrent ? 'var(--text-secondary)' : 'var(--text-muted)', fontWeight: isCurrent ? 600 : undefined }}>
+                            {year}
+                          </span>
+                          {/* Role row */}
+                          <div className="flex items-center gap-2 flex-wrap">
+                            <p className="leading-tight" style={{ fontSize: isCurrent ? '0.95rem' : '0.875rem', fontWeight: isCurrent ? 700 : 600, color: 'var(--text-primary)' }}>{role}</p>
+                            {isCurrent && (
+                              <span className="font-mono text-xs px-1.5 py-0.5 rounded-sm animate-glow" style={{ backgroundColor: 'var(--accent)', color: 'var(--bg-primary)', fontSize: '0.6rem', letterSpacing: '0.1em' }}>
+                                CURRENT
+                              </span>
+                            )}
+                          </div>
+                          {company && (
+                            <p className="font-mono text-xs mt-0.5" style={{ color: 'var(--accent)', opacity: isCurrent ? 1 : 0.8 }}>{company}</p>
+                          )}
+                          <div className="flex flex-wrap gap-1 mt-1.5" aria-label={`Skills: ${tags.join(', ')}`}>
+                            {tags.map(t => <span key={t} className="bp-tag" aria-hidden="true">{t}</span>)}
+                          </div>
+                        </div>
+                      </li>
+                    )
+                  })}
                 </ol>
               </div>
             </FadeIn>
